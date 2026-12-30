@@ -39,7 +39,7 @@ book_info = growth_vi.keys()
 print(book_info)
 sell = growth_vi["sell_summary"]
 buy = growth_vi["buy_summary"]
-#print(f"Sell Summary: {sell}")
+print(f"Sell Summary: {sell}")
 print(f"Buy Summary: {buy}")
 
 # The Sell Summary gives the amount, pricePerUnit, and orders and there are multiple dictionaries
